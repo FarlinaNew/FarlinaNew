@@ -1,0 +1,51 @@
+name: PaleoPlaces
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: 17.0
+  developmentLanguage: en
+packages:
+  SwiftAlgorithms:
+    url: https://github.com/apple/swift-algorithms.git
+    from: 1.2.0
+targets:
+  PaleoPlaces:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: Sources
+    resources:
+      - path: Resources
+    info:
+      path: Resources/Info.plist
+      properties:
+        UILaunchScreen:
+          UIColorName: AccentColor
+        NSLocationWhenInUseUsageDescription: "We use your location to tag places you visit."
+        NSLocationAlwaysAndWhenInUseUsageDescription: "We use your location to tag places you visit."
+        NSPhotoLibraryUsageDescription: "Allow selecting photos to attach to places."
+        UIRequiresFullScreen: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.PaleoPlaces
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: 0.1.0
+    entitlements:
+      path: Resources/PaleoPlaces.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.files.user-selected.read-write: true
+        com.apple.developer.location.push: true
+    dependencies:
+      - package: SwiftAlgorithms
+    scheme:
+      testTargets: [PaleoPlacesTests]
+  PaleoPlacesTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Tests
+    dependencies:
+      - target: PaleoPlaces
