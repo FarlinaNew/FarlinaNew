@@ -1,0 +1,368 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		PPALEO_BUILD_PaleoPlacesApp /* PaleoPlacesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPALEO_FILE_PaleoPlacesApp /* PaleoPlacesApp.swift */; };
+		PPALEO_BUILD_Enums /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPALEO_FILE_Enums; };
+		PPALEO_BUILD_PhotoAsset /* PhotoAsset.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPALEO_FILE_PhotoAsset; };
+		PPALEO_BUILD_Place /* Place.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPALEO_FILE_Place; };
+		PPALEO_BUILD_LocationManager /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPALEO_FILE_LocationManager; };
+		PPALEO_BUILD_PhotoService /* PhotoService.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPALEO_FILE_PhotoService; };
+		PPALEO_BUILD_ExportService /* ExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPALEO_FILE_ExportService; };
+		PPALEO_BUILD_MapSnapshotService /* MapSnapshotService.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPALEO_FILE_MapSnapshotService; };
+		PPALEO_BUILD_SeedData /* SeedData.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPALEO_FILE_SeedData; };
+		PPALEO_BUILD_MapScreen /* MapScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPALEO_FILE_MapScreen; };
+		PPALEO_BUILD_AddEditPlaceScreen /* AddEditPlaceScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPALEO_FILE_AddEditPlaceScreen; };
+		PPALEO_BUILD_PlacesListScreen /* PlacesListScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPALEO_FILE_PlacesListScreen; };
+		PPALEO_BUILD_PlaceDetailScreen /* PlaceDetailScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPALEO_FILE_PlaceDetailScreen; };
+		PPALEO_BUILD_StatsScreen /* StatsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPALEO_FILE_StatsScreen; };
+		PPALEO_BUILD_SettingsScreen /* SettingsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPALEO_FILE_SettingsScreen; };
+		PPALEO_BUILD_FilterState /* FilterState.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPALEO_FILE_FilterState; };
+		PPALEO_BUILD_AppState /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = PPALEO_FILE_AppState; };
+		PPALEO_BUILD_Assets /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = PPALEO_FILE_Assets; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		PPALEO_PRODUCT_REF /* PaleoPlaces.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PaleoPlaces.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		PPALEO_FILE_PaleoPlacesApp /* PaleoPlacesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaleoPlacesApp.swift; sourceTree = "<group>"; };
+		PPALEO_FILE_Enums /* Enums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enums.swift; sourceTree = "<group>"; };
+		PPALEO_FILE_PhotoAsset /* PhotoAsset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoAsset.swift; sourceTree = "<group>"; };
+		PPALEO_FILE_Place /* Place.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Place.swift; sourceTree = "<group>"; };
+		PPALEO_FILE_LocationManager /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		PPALEO_FILE_PhotoService /* PhotoService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoService.swift; sourceTree = "<group>"; };
+		PPALEO_FILE_ExportService /* ExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportService.swift; sourceTree = "<group>"; };
+		PPALEO_FILE_MapSnapshotService /* MapSnapshotService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapSnapshotService.swift; sourceTree = "<group>"; };
+		PPALEO_FILE_SeedData /* SeedData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeedData.swift; sourceTree = "<group>"; };
+		PPALEO_FILE_MapScreen /* MapScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapScreen.swift; sourceTree = "<group>"; };
+		PPALEO_FILE_AddEditPlaceScreen /* AddEditPlaceScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddEditPlaceScreen.swift; sourceTree = "<group>"; };
+		PPALEO_FILE_PlacesListScreen /* PlacesListScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlacesListScreen.swift; sourceTree = "<group>"; };
+		PPALEO_FILE_PlaceDetailScreen /* PlaceDetailScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceDetailScreen.swift; sourceTree = "<group>"; };
+		PPALEO_FILE_StatsScreen /* StatsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsScreen.swift; sourceTree = "<group>"; };
+		PPALEO_FILE_SettingsScreen /* SettingsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsScreen.swift; sourceTree = "<group>"; };
+		PPALEO_FILE_FilterState /* FilterState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterState.swift; sourceTree = "<group>"; };
+		PPALEO_FILE_AppState /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		PPALEO_FILE_InfoPlist /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		PPALEO_FILE_Assets /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		PPALEO_FRAMEWORKS_PHASE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		PPALEO_MAIN_GROUP = {
+			isa = PBXGroup;
+			children = (
+				PPALEO_GROUP_Sources /* Sources */,
+				PPALEO_GROUP_Products /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		PPALEO_GROUP_Products /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				PPALEO_PRODUCT_REF /* PaleoPlaces.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		PPALEO_GROUP_Sources /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				PPALEO_GROUP_App /* App */,
+				PPALEO_GROUP_Models /* Models */,
+				PPALEO_GROUP_Services /* Services */,
+				PPALEO_GROUP_Views /* Views */,
+				PPALEO_GROUP_Resources /* Resources */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		PPALEO_GROUP_App /* App */ = {
+			isa = PBXGroup;
+			children = (
+				PPALEO_FILE_PaleoPlacesApp /* PaleoPlacesApp.swift */,
+				PPALEO_FILE_AppState /* AppState.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		PPALEO_GROUP_Models /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				PPALEO_FILE_Enums /* Enums.swift */,
+				PPALEO_FILE_PhotoAsset /* PhotoAsset.swift */,
+				PPALEO_FILE_Place /* Place.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		PPALEO_GROUP_Services /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				PPALEO_FILE_LocationManager /* LocationManager.swift */,
+				PPALEO_FILE_PhotoService /* PhotoService.swift */,
+				PPALEO_FILE_ExportService /* ExportService.swift */,
+				PPALEO_FILE_MapSnapshotService /* MapSnapshotService.swift */,
+				PPALEO_FILE_SeedData /* SeedData.swift */,
+				PPALEO_FILE_FilterState /* FilterState.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		PPALEO_GROUP_Views /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				PPALEO_GROUP_Views_Map /* Map */,
+				PPALEO_FILE_AddEditPlaceScreen /* AddEditPlaceScreen.swift */,
+				PPALEO_FILE_PlacesListScreen /* PlacesListScreen.swift */,
+				PPALEO_FILE_PlaceDetailScreen /* PlaceDetailScreen.swift */,
+				PPALEO_FILE_StatsScreen /* StatsScreen.swift */,
+				PPALEO_FILE_SettingsScreen /* SettingsScreen.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		PPALEO_GROUP_Views_Map /* Map */ = {
+			isa = PBXGroup;
+			children = (
+				PPALEO_FILE_MapScreen /* MapScreen.swift */,
+			);
+			path = Map;
+			sourceTree = "<group>";
+		};
+		PPALEO_GROUP_Resources /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				PPALEO_FILE_InfoPlist /* Info.plist */,
+				PPALEO_FILE_Assets /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		PPALEO_TARGET /* PaleoPlaces */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = PPALEO_BUILD_CONFIG_LIST /* Build configuration list for PBXNativeTarget "PaleoPlaces" */;
+			buildPhases = (
+				PPALEO_SOURCES_PHASE /* Sources */,
+				PPALEO_FRAMEWORKS_PHASE /* Frameworks */,
+				PPALEO_RESOURCES_PHASE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PaleoPlaces;
+			productName = PaleoPlaces;
+			productReference = PPALEO_PRODUCT_REF /* PaleoPlaces.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PPALEO_PROJECT /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				ORGANIZATIONNAME = "PaleoPlaces";
+			};
+			buildConfigurationList = PPALEO_PROJECT_BUILD_CONFIG_LIST /* Build configuration list for PBXProject "PaleoPlaces" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = PPALEO_MAIN_GROUP;
+			productRefGroup = PPALEO_GROUP_Products /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				PPALEO_TARGET /* PaleoPlaces */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		PPALEO_RESOURCES_PHASE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				PPALEO_BUILD_Assets /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		PPALEO_SOURCES_PHASE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				PPALEO_BUILD_PaleoPlacesApp /* PaleoPlacesApp.swift in Sources */,
+				PPALEO_BUILD_AppState /* AppState.swift in Sources */,
+				PPALEO_BUILD_Enums /* Enums.swift in Sources */,
+				PPALEO_BUILD_PhotoAsset /* PhotoAsset.swift in Sources */,
+				PPALEO_BUILD_Place /* Place.swift in Sources */,
+				PPALEO_BUILD_LocationManager /* LocationManager.swift in Sources */,
+				PPALEO_BUILD_PhotoService /* PhotoService.swift in Sources */,
+				PPALEO_BUILD_ExportService /* ExportService.swift in Sources */,
+				PPALEO_BUILD_MapSnapshotService /* MapSnapshotService.swift in Sources */,
+				PPALEO_BUILD_SeedData /* SeedData.swift in Sources */,
+				PPALEO_BUILD_FilterState /* FilterState.swift in Sources */,
+				PPALEO_BUILD_MapScreen /* MapScreen.swift in Sources */,
+				PPALEO_BUILD_AddEditPlaceScreen /* AddEditPlaceScreen.swift in Sources */,
+				PPALEO_BUILD_PlacesListScreen /* PlacesListScreen.swift in Sources */,
+				PPALEO_BUILD_PlaceDetailScreen /* PlaceDetailScreen.swift in Sources */,
+				PPALEO_BUILD_StatsScreen /* StatsScreen.swift in Sources */,
+				PPALEO_BUILD_SettingsScreen /* SettingsScreen.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		PPALEO_DEBUG /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				INFOPLIST_FILE = Sources/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.PaleoPlaces;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = NO;
+			};
+			name = Debug;
+		};
+		PPALEO_RELEASE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				INFOPLIST_FILE = Sources/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.PaleoPlaces;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		PPALEO_BUILD_CONFIG_LIST /* Build configuration list for PBXNativeTarget "PaleoPlaces" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				PPALEO_DEBUG /* Debug */,
+				PPALEO_RELEASE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		PPALEO_PROJECT_BUILD_CONFIG_LIST /* Build configuration list for PBXProject "PaleoPlaces" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				PPALEO_DEBUG /* Debug */,
+				PPALEO_RELEASE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = PPALEO_PROJECT /* Project object */;
+}
