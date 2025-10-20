@@ -102,6 +102,10 @@ struct MapScreen: View {
             }
             .onAppear {
                 LocationManager.shared.requestWhenInUse()
+                if let c = appState.mapCenter {
+                    position = .region(MKCoordinateRegion(center: c, span: MKCoordinateSpan(latitudeDelta: 0.02, longitudeDelta: 0.02)))
+                    appState.mapCenter = nil
+                }
             }
         }
     }
