@@ -1,7 +1,9 @@
 import SwiftUI
+import SwiftData
 
 struct SettingsScreen: View {
     @EnvironmentObject private var filter: FilterState
+    @Query(sort: \Place.visitedAt, order: .reverse) private var places: [Place]
 
     @State private var csvURL: URL? = nil
     @State private var pdfURL: URL? = nil
@@ -24,16 +26,7 @@ struct SettingsScreen: View {
         }
     }
 
-    private func filteredPlaces() -> [Place] {
-        // Pull directly via SwiftData if needed; reuse Stats approach if shared
-        do {
-            let context = try ModelContainer(for: Place.self, PhotoAsset.self).mainContext
-            let all = try context.fetch(FetchDescriptor<Place>())
-            return all.filter { filter.contains($0.visitedAt) }
-        } catch {
-            return []
-        }
-    }
+    private func filteredPlaces() -> [Place] { places.filter { filter.contains($0.visitedAt) } }
 
     private func prepareCSV() async throws {
         let url = try ExportService.exportCSV(places: filteredPlaces())

@@ -1,6 +1,7 @@
 import SwiftUI
 import Photos
 import PhotosUI
+import UIKit
 
 enum PhotoServiceError: Error { case imageLoadFailed, saveFailed }
 
