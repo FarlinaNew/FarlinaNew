@@ -46,7 +46,7 @@ struct StatsScreen: View {
         VStack(alignment: .leading, spacing: 10) {
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: 10) {
-                    ForEach(QuickRange.allTime == .allTime ? [QuickRange.thisYear, .lastYear, .last30Days, .allTime, .custom] : QuickRange.allCases, id: \.self) { r in
+                    ForEach(QuickRange.allCases) { r in
                         Button(action: { filter.selectedRange = r }) {
                             Text(r.rawValue)
                                 .font(.subheadline)
