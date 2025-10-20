@@ -26,6 +26,9 @@ struct ExportService {
     }
 
     static func exportPDF(title: String, places: [Place]) async throws -> URL {
+        // Precompute snapshot since PDF renderer is synchronous
+        let snapshotImage = try? await MapSnapshotService.snapshot(places: places, size: CGSize(width: 520, height: 380))
+
         // Build a PDF with: cover, map snapshot, table pages
         let pageRect = CGRect(x: 0, y: 0, width: 612, height: 792) // US Letter @72dpi
         let renderer = UIGraphicsPDFRenderer(bounds: pageRect)
@@ -45,8 +48,7 @@ struct ExportService {
 
             // Map snapshot page
             ctx.beginPage()
-            let snapshot = try? await MapSnapshotService.snapshot(places: places, size: CGSize(width: 520, height: 380))
-            if let image = snapshot {
+            if let image = snapshotImage {
                 image.draw(in: CGRect(x: 46, y: 80, width: 520, height: 380))
             }
             ("Map of filtered places" as NSString).draw(at: CGPoint(x: 40, y: 480), withAttributes: smallAttrs)
