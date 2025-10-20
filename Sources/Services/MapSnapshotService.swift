@@ -16,7 +16,13 @@ struct MapSnapshotService {
         }
 
         let snapshotter = MKMapSnapshotter(options: options)
-        let snapshot = try await snapshotter.start()
+        let snapshot: MKMapSnapshotter.Snapshot = try await withCheckedThrowingContinuation { continuation in
+            snapshotter.start { snapshot, error in
+                if let error { continuation.resume(throwing: error) }
+                else if let snapshot { continuation.resume(returning: snapshot) }
+                else { continuation.resume(throwing: NSError(domain: "MapSnapshotService", code: -1)) }
+            }
+        }
         let image = snapshot.image
 
         UIGraphicsBeginImageContextWithOptions(size, true, 0)
