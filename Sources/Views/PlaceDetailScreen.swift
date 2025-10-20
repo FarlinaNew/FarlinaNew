@@ -1,5 +1,7 @@
 import SwiftUI
 import MapKit
+import SwiftData
+import CoreLocation
 
 struct PlaceDetailScreen: View, Identifiable {
     let id = UUID()
@@ -23,7 +25,10 @@ struct PlaceDetailScreen: View, Identifiable {
                     HStack(spacing: 12) {
                         Label(place.category.displayName, systemImage: "tag.fill").foregroundStyle(place.category.color)
                         Label(place.geologicalPeriod.rawValue, systemImage: "clock")
-                        Label(place.visitedAt, systemImage: "calendar")
+                        HStack(spacing: 4) {
+                            Image(systemName: "calendar")
+                            Text(place.visitedAt, style: .date)
+                        }
                     }
                     .font(.subheadline).foregroundStyle(.secondary)
 
