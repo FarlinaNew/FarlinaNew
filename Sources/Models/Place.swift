@@ -37,3 +37,10 @@ final class Place {
 extension Place {
     var coordinate: (lat: Double, lon: Double) { (latitude, longitude) }
 }
+
+extension Place: Identifiable {}
+
+extension Place: Hashable {
+    static func == (lhs: Place, rhs: Place) -> Bool { lhs.id == rhs.id }
+    func hash(into hasher: inout Hasher) { hasher.combine(id) }
+}
